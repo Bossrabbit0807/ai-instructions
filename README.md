@@ -8,13 +8,13 @@
 | --- | --- | --- | --- |
 | 正式な書式規定に合わせて手順書を整備する | [Word手順書 フォーマット規定準拠・再整備・品質保証指示書](documentation/word_format_spec_compliance_instructions_v4.md) | 4.1 | 書式規定書（FORMAT_SPEC）、編集対象の手順書（TARGET） |
 | 意味・書式・機能を保持して日英または英日へ翻訳する | [Word技術手順書 日英・英日翻訳／書式保全／品質保証指示書](documentation/word_procedure_translation_instructions_v1.md) | 1.2 | 翻訳元の手順書（SOURCE）、翻訳方向 |
-| 標準Windows 11で動くRedmine更新通知アプリを設計・作成する | [Redmine Watcher 詳細設計指示書](documentation/redmine_watcher_detailed_design_instructions_v1.md) | 1.1 | 指示書本文（環境条件は任意、APIキーの提示は不要） |
+| Windows PowerShell 5.1だけでRedmine更新通知ツールを設計・作成する | [Redmine Watcher 詳細設計・作成指示書（PowerShell版）](documentation/redmine_watcher_detailed_design_instructions_v1.md) | 1.2 | 指示書本文（環境条件は任意、APIキーの提示は不要） |
 
 ファイル名の `v4` / `v1` は既存リンクを保つための系列名です。適用する版・改訂日は各指示書の冒頭を確認してください。
 
 ## Redmine Watcherの使い方
 
-指示書本文と末尾の「ツールを作成する」を社内AIに渡してください。業務PCはWindows 11同梱の機能を利用し、アプリ本体は承認済みの開発環境でビルドする構成です。設計書だけが必要な場合の依頼例もあります。
+指示書本文と末尾の「ツールを作成する」を社内AIに渡すと、承認されたWindows PowerShell 5.1で直接起動できる `RedmineWatcher.ps1`、利用手順、試験結果を依頼できます。ビルド・追加モジュールは不要です。Windows通知と受信トレイを使い、未読と同期位置を端末のJSONファイルに保存します。設計書だけが必要な場合の依頼例もあります。
 
 ## Word手順書の使い方
 
